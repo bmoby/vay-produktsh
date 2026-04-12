@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f2e7d7;
+  --surface: rgba(255, 249, 240, 0.82);
+  --surface-strong: #fffaf2;
+  --ink: #17323b;
+  --ink-muted: #5f6f74;
+  --line: rgba(23, 50, 59, 0.12);
+  --accent-sun: #f4b63d;
+  --accent-coral: #ef7a53;
+  --accent-lagoon: #2f9f93;
+  --shadow-soft: 0 24px 60px rgba(88, 61, 25, 0.14);
+  --shadow-strong: 0 30px 80px rgba(88, 61, 25, 0.2);
+  --font-sans-stack: "Avenir Next", "Trebuchet MS", "Segoe UI", sans-serif;
+  --font-mono-stack: "IBM Plex Mono", "SFMono-Regular", "Consolas", monospace;
+  --font-display-stack: "Iowan Old Style", "Palatino Linotype", "Book Antiqua",
+    "Times New Roman", serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--ink);
+  --font-sans: var(--font-sans-stack);
+  --font-mono: var(--font-mono-stack);
+  --font-display: var(--font-display-stack);
+}
+
+body {
+  position: relative;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-sans-stack);
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(circle at 12% 12%, rgba(244, 182, 61, 0.5), transparent 24%),
+    radial-gradient(circle at 84% 14%, rgba(239, 122, 83, 0.4), transparent 20%),
+    radial-gradient(circle at 86% 74%, rgba(47, 159, 147, 0.28), transparent 24%),
+    linear-gradient(180deg, #fff5e9 0%, #f7ebda 42%, #f2e7d7 100%);
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.26) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.2) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent 92%);
+  opacity: 0.7;
+}
+
+::selection {
+  background: rgba(239, 122, 83, 0.24);
+  color: var(--ink);
+}
