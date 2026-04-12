@@ -25,6 +25,7 @@ export default function PageCard({
   panelDescription,
   buttonVariant = "primary",
 }: PageCardProps) {
+  // Swap only the button treatment so the page content can stay reusable.
   const buttonClassName =
     buttonVariant === "primary"
       ? "inline-flex items-center justify-center rounded-full bg-[linear-gradient(135deg,var(--accent-coral),var(--accent-sun))] px-6 py-3 text-sm font-semibold text-white shadow-[0_18px_36px_rgba(239,122,83,0.28)] transition duration-200 hover:-translate-y-0.5"
@@ -67,6 +68,7 @@ export default function PageCard({
           </div>
         </div>
 
+        {/* Decorative panel with the color story for the current page. */}
         <aside className="rounded-[1.75rem] bg-[linear-gradient(160deg,#15343d_0%,#1e5b62_58%,#2f9f93_100%)] p-6 text-white shadow-[0_24px_50px_rgba(24,54,63,0.26)]">
           <p className="text-[11px] font-mono uppercase tracking-[0.32em] text-white/70">
             {panelLabel}

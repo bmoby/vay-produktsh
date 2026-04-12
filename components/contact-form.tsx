@@ -29,6 +29,7 @@ function getInitialValues(): FormValues {
   }
 
   try {
+    // Restore the draft only if the stored payload is still valid JSON.
     const parsedValues = JSON.parse(savedValues) as Partial<FormValues>;
 
     return {
@@ -46,6 +47,7 @@ export default function ContactForm() {
   const [values, setValues] = useState<FormValues>(getInitialValues);
 
   useEffect(() => {
+    // Keep the current draft in sync with localStorage on every change.
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(values));
   }, [values]);
 

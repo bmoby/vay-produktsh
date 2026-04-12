@@ -39,6 +39,7 @@ body::before {
   position: fixed;
   inset: 0;
   z-index: -2;
+  /* Layered gradients give the page its warm ambient background. */
   background:
     radial-gradient(circle at 12% 12%, rgba(244, 182, 61, 0.5), transparent 24%),
     radial-gradient(circle at 84% 14%, rgba(239, 122, 83, 0.4), transparent 20%),
@@ -52,6 +53,7 @@ body::after {
   inset: 0;
   z-index: -1;
   pointer-events: none;
+  /* The faint grid keeps the background from feeling flat. */
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.26) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.2) 1px, transparent 1px);

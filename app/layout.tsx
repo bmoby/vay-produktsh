@@ -3,6 +3,7 @@ import Link from "next/link";
 import NavLink from "@/components/nav-link";
 import "./globals.css";
 
+// Comment dlya testa
 export const metadata: Metadata = {
   title: "Vay-Produktsh",
   description: "Colorful storefront website built with Next.js",
