@@ -10,6 +10,8 @@ export default function Home() {
       buttonText="Open second page"
       secondaryButtonHref="/form"
       secondaryButtonText="Open form"
+      thirdButtonHref="#"
+      thirdButtonText="Third button"
       tags={["Warm gradients", "Clear contrast", "Responsive layout"]}
       panelLabel="Color Story"
       panelTitle="Saffron, coral, and lagoon tones give the site more personality."

@@ -8,6 +8,8 @@ type PageCardProps = {
   buttonText: string;
   secondaryButtonHref?: string;
   secondaryButtonText?: string;
+  thirdButtonHref?: string;
+  thirdButtonText?: string;
   tags: string[];
   panelLabel: string;
   panelTitle: string;
@@ -23,6 +25,8 @@ export default function PageCard({
   buttonText,
   secondaryButtonHref,
   secondaryButtonText,
+  thirdButtonHref,
+  thirdButtonText,
   tags,
   panelLabel,
   panelTitle,
@@ -61,6 +65,14 @@ export default function PageCard({
                 className="inline-flex items-center justify-center rounded-full border border-[var(--line)] bg-white/75 px-6 py-3 text-sm font-semibold text-[var(--ink)] transition duration-200 hover:-translate-y-0.5 hover:bg-white"
               >
                 {secondaryButtonText}
+              </Link>
+            ) : null}
+            {thirdButtonHref && thirdButtonText ? (
+              <Link
+                href={thirdButtonHref}
+                className="inline-flex items-center justify-center rounded-full border border-[var(--line)] bg-white/75 px-6 py-3 text-sm font-semibold text-[var(--ink)] transition duration-200 hover:-translate-y-0.5 hover:bg-white"
+              >
+                {thirdButtonText}
               </Link>
             ) : null}
             <span className="inline-flex items-center rounded-full border border-white/70 bg-white/60 px-4 py-3 text-sm text-[var(--ink-muted)]">
