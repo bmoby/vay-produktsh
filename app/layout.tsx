@@ -4,7 +4,7 @@ import NavLink from "@/components/nav-link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Vay Produkti",
+  title: "Vay-Produktsh",
   description: "Colorful storefront website built with Next.js",
 };
 
@@ -26,7 +26,7 @@ export default function RootLayout({
                 </span>
                 <span>
                   <span className="block font-display text-2xl leading-none text-[var(--ink)]">
-                    Vay Produkti
+                    Vay-Produktsh
                   </span>
                   <span className="mt-1 block text-sm text-[var(--ink-muted)]">
                     Bright neighborhood storefront
