@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f2e7d7;
-  --surface: rgba(255, 249, 240, 0.82);
-  --surface-strong: #fffaf2;
+  --background: #e5f0e2;
+  --surface: rgba(247, 251, 245, 0.82);
+  --surface-strong: #f8fcf6;
   --ink: #17323b;
   --ink-muted: #5f6f74;
   --line: rgba(23, 50, 59, 0.12);
   --accent-sun: #f4b63d;
   --accent-coral: #ef7a53;
   --accent-lagoon: #2f9f93;
-  --shadow-soft: 0 24px 60px rgba(88, 61, 25, 0.14);
-  --shadow-strong: 0 30px 80px rgba(88, 61, 25, 0.2);
+  --shadow-soft: 0 24px 60px rgba(47, 85, 54, 0.14);
+  --shadow-strong: 0 30px 80px rgba(47, 85, 54, 0.2);
   --font-sans-stack: "Avenir Next", "Trebuchet MS", "Segoe UI", sans-serif;
   --font-mono-stack: "IBM Plex Mono", "SFMono-Regular", "Consolas", monospace;
   --font-display-stack: "Iowan Old Style", "Palatino Linotype", "Book Antiqua",
@@ -39,12 +39,12 @@ body::before {
   position: fixed;
   inset: 0;
   z-index: -2;
-  /* Layered gradients give the page its warm ambient background. */
+  /* Layered gradients give the page a soft green ambient background. */
   background:
-    radial-gradient(circle at 12% 12%, rgba(244, 182, 61, 0.5), transparent 24%),
-    radial-gradient(circle at 84% 14%, rgba(239, 122, 83, 0.4), transparent 20%),
-    radial-gradient(circle at 86% 74%, rgba(47, 159, 147, 0.28), transparent 24%),
-    linear-gradient(180deg, #fff5e9 0%, #f7ebda 42%, #f2e7d7 100%);
+    radial-gradient(circle at 12% 12%, rgba(167, 210, 153, 0.38), transparent 24%),
+    radial-gradient(circle at 84% 14%, rgba(132, 187, 138, 0.3), transparent 20%),
+    radial-gradient(circle at 86% 74%, rgba(84, 146, 114, 0.2), transparent 24%),
+    linear-gradient(180deg, #f7fcf4 0%, #eef7eb 42%, #e5f0e2 100%);
 }
 
 body::after {
@@ -63,6 +63,6 @@ body::after {
 }
 
 ::selection {
-  background: rgba(239, 122, 83, 0.24);
+  background: rgba(132, 187, 138, 0.26);
   color: var(--ink);
 }
